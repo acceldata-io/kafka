@@ -72,7 +72,7 @@ versions += [
   javassist: "3.27.0-GA",
   jetty: "9.4.57.v20241219",
   jersey: "2.34",
-  jline: "3.30.14",
+  jline: "3.30.15",
   jmh: "1.27",
   hamcrest: "2.2",
   scalaLogging: "3.9.3",
